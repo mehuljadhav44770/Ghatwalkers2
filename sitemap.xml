@@ -1,0 +1,22 @@
+\<?xml version="1.0" encoding="UTF-8"?>
+
+\<urlset xmlns="[http://www.sitemaps.org/schemas/sitemap/0.9](http://www.sitemaps.org/schemas/sitemap/0.9)">
+
+&#x20; \<!-- Homepage -->
+
+&#x20; \<url>     \<loc>[https://www.ghatwalkers.in/](https://www.ghatwalkers.in/)\</loc>     \<priority>1.0\</priority>   \</url>
+
+&#x20; \<!-- Main website sections -->
+
+&#x20; \<url>     \<loc>[https://www.ghatwalkers.in/#trips](https://www.ghatwalkers.in/#trips)\</loc>     \<priority>0.9\</priority>   \</url>
+
+&#x20; \<url>     \<loc>[https://www.ghatwalkers.in/#our-story](https://www.ghatwalkers.in/#our-story)\</loc>     \<priority>0.7\</priority>   \</url>
+
+&#x20; \<url>     \<loc>[https://www.ghatwalkers.in/#journals](https://www.ghatwalkers.in/#journals)\</loc>     \<priority>0.7\</priority>   \</url>
+
+&#x20; \<url>
+&#x20;   \<loc>[https://www.ghatwalkers.in/#gallery](https://www.ghatwalkers.in/#gallery)\</loc>
+&#x20;   \<priority>0.7\</priority>
+&#x20; \</url>
+
+\</urlset>
