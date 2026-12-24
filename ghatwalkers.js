@@ -1,6 +1,6 @@
 /* =============== 1. SETTINGS =============== */
 const CONFIG = {
-  logo: 'logo.png',                  // transparent PNG or SVG
+  logo: 'logo.jpg',                  // transparent PNG or SVG
   whatsapp: '919404946734', instagram: 'https://share.google/cNFWsAaoVxsSCQLvM', email: 'ghatwalkersindia95@gmail.com'    // whatsapp as 91XXXXXXXXXX
 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
