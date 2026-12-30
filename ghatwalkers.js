@@ -201,27 +201,34 @@ const SPOT_IMAGES = {
   'Harishchandragad': 'harishchandragad.jpg',
   'Ratangad': 'ratangad.jpg',
   'Bhandardhara': 'bhandardhara.jpg',
-  'Fireflies Festival': 'Fireflies Festival.jpg',
-  'Waterfall Exploration': 'Waterfall Exploration.jpg',
-  'Himalayas': 'himalayas.jpg',
-  'Ajanta Caves': 'ajanta caves.jpg',
-  'Ellora Caves': 'ellora caves.jpg',
-  'Daulatabad Fort': 'daulatabad fort.jpg',
-  'Lonar Crater': 'lonar crater.jpg',
+
+  'Fireflies Festival': 'fireflies.jpg',
+  'Waterfall Exploration': 'waterfall exploration.jpg',
+  'Himalayas': 'himalayan|himalaya.jpg',
+
+  'Ajanta Caves': 'ajanta Caves.jpg',
+  'Ellora Caves': 'ellora.jpg',
+  'Daulatabad Fort': 'daulatabad.jpg',
+  'Lonar Crater': 'lonar craterjpg',
+  'Lonar Lake': 'lonar lake.jpg',
   'Bibi Ka Maqbara': 'bibi ka maqbara.jpg',
-  'Chhatrapati Sambhajinagar': 'chhatrapati sambhajinagar.jpg',
+  'Chhatrapati Sambhajinagar': 'sambhajinagar.jpg',
+
   'Pune': 'pune.jpg',
   'Mumbai': 'mumbai.jpg',
   'Lonavala': 'lonavala.jpg',
-  'Imagica Theme Park': 'imagica theme park.jpg',
+  'Imagica Theme Park': 'imagica.jpg',
   'Science Centre': 'science centre.jpg',
-  'Nature & Wildlife Exploration': 'nature & wildlife exploration.jpg',
-  'Jungle Adventure Camp': 'jungle adventure camp.jpg',
-  'Historical Forts': 'historical forts.jpg',
+
+  'Nature & Wildlife Exploration': 'nature|wildlife.jpg',
+  'Jungle Adventure Camp': 'jungle adventure.jpg',
+  'Historical Forts': 'historical fort.jpg',
+
   'Kedarnath': 'kedarnath.jpg',
   'Badrinath': 'badrinath.jpg',
   'Char Dham': 'char dham.jpg',
   'Vaishno Devi': 'vaishno devi.jpg',
+
   'Shirdi': 'shirdi.jpg',
   'Shani Shingnapur': 'shani shingnapur.jpg',
   'Pandharpur': 'pandharpur.jpg',
@@ -234,34 +241,36 @@ const SPOT_IMAGES = {
   'Omkareshwar': 'omkareshwar.jpg',
   'Ujjain': 'ujjain.jpg',
   'Ashtavinayak': 'ashtavinayak.jpg',
-  'Nashik Panchavati': 'nashik panchavati.jpg',
+  'Nashik Panchavati': 'panchavati|nashik.jpg',
+
   'Hampi': 'hampi.jpg',
   'Kerala': 'kerala.jpg',
   'Kasol': 'kasol.jpg',
   'Rishikesh': 'rishikesh.jpg',
   'Kedarkantha': 'kedarkantha.jpg',
-  'Dehradun': 'dehradun.jpg',
-  'Delhi': 'delhi.jpg',
-  'Vasota Jungle': 'vasota jungle.jpg',
-  'Harihar Fort': 'harihar fort.jpg',
-  'Raigad Fort': 'raigad fort.jpg',
-  'Jivdhan Fort': 'jivdhan fort.jpg',
+  'Dehradun': 'Dehradun.jpg',
+  'Delhi': 'Delhi.jpg',
+
+  'Harihar Fort': 'harihar.jpg',
+  'Raigad Fort': 'raigad.jpg',
+  'Jivdhan Fort': 'jivdhan.jpg',
   'Bhairavgad': 'bhairavgad.jpg',
-  'Alang–Madan–Kulang': 'Alang-Madan-Kulang.jpg',
+  'Alang–Madan–Kulang': 'alang–madan–kulang.jpg',
+
   'Andharban': 'andharban.jpg',
   'Adrai': 'adrai.jpg',
-  'Devkund Waterfall': 'devkund waterfall.jpg',
-  'Kalu Waterfall': 'kalu waterfall.jpg',
-  'Tadiandamol': 'tadiandamol.jpg',
-  'Pushpagiri': 'pushpagiri.jpg',
-  'Tarkarli': 'tarkarli.jpg',
-  'Nenemachi Waterfall': 'nenemachi waterfall.jpg',
-  'Lonar Lake': 'lonar lake.jpg',
-  'Mahabaleshwar': 'mahabaleshwar.jpg',
-  'Panchgani': 'panchgani.jpg',
-  'Matheran': 'matheran.jpg'
-};
+  'Devkund Waterfall': 'Devkund Waterfall.jpg',
+  'Kalu Waterfall': 'Kalu Waterfall.jpg',
 
+  'Tadiandamol': 'Tadiandamol.jpg',
+  'Pushpagiri': 'Pushpagiri.jpg',
+  'Tarkarli': 'Tarkarli.jpg',
+  'Nenemachi Waterfall': 'Nenemachi Waterfall.jpg',
+
+  'Mahabaleshwar': 'Mahabaleshwar.jpg',
+  'Panchgani': 'Panchgani.jpg',
+  'Matheran': 'Matheran.jpg'
+};
 function getTripImage(name) {
   const n = name.toLowerCase();
 
@@ -338,7 +347,7 @@ function getTripImage(name) {
     if (pattern.test(n)) return SPOT_IMAGES[spot];
   }
 
-  return 'sahyadri.jpg';
+  return 'fort.jpg';
 }
 const RAW = {
 'Ladies Special': `Ladies Special Goa Tour|7999|G
@@ -495,7 +504,7 @@ const card = t => `
       alt="${t.name}"
       loading="lazy"
       decoding="async"
-      onerror="this.remove()"
+      onerror="this.onerror=null;this.src='fort.jpg';"
     >
 
     <h3>${t.name}</h3>
